@@ -1,0 +1,30 @@
+[
+  {
+    "input": "function getUser(users, id) {\n  return users.find(user => user.id = id);\n}\n",
+    "result": {
+      "review": {
+        "summary": "The code has an assignment bug inside the find callback.",
+        "language": "JavaScript",
+        "bugs": [
+          {
+            "issue": "The code uses assignment '=' instead of comparison '==='.",
+            "severity": "high",
+            "suggestion": "Use user.id === id inside the find callback."
+          }
+        ],
+        "security_issues": [],
+        "performance_issues": [],
+        "improved_code": "function getUser(users, id) {\n  return users.find(user => user.id === id);\n}",
+        "out_of_scope": false
+      },
+      "metrics": {
+        "latencyMs": 4834,
+        "inputTokens": 477,
+        "outputTokens": 127,
+        "totalTokens": 604,
+        "estimatedCostUsd": 0.000148
+      }
+    },
+    "createdAt": "2026-05-04T11:28:44.705Z"
+  }
+]

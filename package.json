@@ -1,0 +1,18 @@
+{
+  "name": "ai-code-review-agent",
+  "version": "1.0.0",
+  "description": "AI Code Review Assistant using OpenAI SDK and Promptfoo evaluation",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "eval": "npx promptfoo eval -c promptfoo.yaml"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "promptfoo": "^0.99.0"
+  }
+}
